@@ -86,7 +86,7 @@ export default function Step4Activities() {
             ))}
           </div>
           <p className="text-xs text-gray-500 mt-2">
-            Select the types of activities you're interested in. You can choose multiple categories.
+            Select the types of activities you&apos;re interested in. You can choose multiple categories.
           </p>
         </div>
 
@@ -153,7 +153,7 @@ export default function Step4Activities() {
               </div>
             </div>
             <p className="text-xs text-gray-500 mt-3 text-center">
-              We'll show you personalized recommendations based on your preferences
+              We&apos;ll show you personalized recommendations based on your preferences
             </p>
           </div>
         </div>

@@ -52,7 +52,7 @@ export default function Step2Flights() {
           Flight Preferences
         </h3>
         <p className="text-gray-600">
-          Tell us about your flight preferences and we'll find the best options
+          Tell us about your flight preferences and we&apos;ll find the best options
         </p>
       </div>
 

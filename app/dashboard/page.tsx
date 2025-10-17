@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { motion } from 'framer-motion';
 import { useTripStore } from '@/lib/store/tripStore';
 import { useAuth } from '@/lib/auth/authContext';
+import { Flight, Accommodation, Activity as ActivityType } from '@/types/travel';
 import { 
   Plus, 
   Plane, 
@@ -51,7 +52,7 @@ export default function DashboardPage() {
     actionText,
     showButton = true
   }: {
-    icon: any;
+    icon: React.ComponentType<{ className?: string }>;
     title: string;
     description: string;
     actionText: string;
@@ -155,7 +156,7 @@ export default function DashboardPage() {
             {flights.length > 0 ? (
               <div className="space-y-4">
                 {flights.map((item) => (
-                  <FlightCard key={item.data.id} flight={item.data as any} />
+                  <FlightCard key={item.data.id} flight={item.data as Flight} />
                 ))}
               </div>
             ) : (
@@ -189,7 +190,7 @@ export default function DashboardPage() {
             {accommodations.length > 0 ? (
               <div className="space-y-4">
                 {accommodations.map((item) => (
-                  <AccommodationCard key={item.data.id} accommodation={item.data as any} />
+                  <AccommodationCard key={item.data.id} accommodation={item.data as Accommodation} />
                 ))}
               </div>
             ) : (
@@ -223,7 +224,7 @@ export default function DashboardPage() {
             {activities.length > 0 ? (
               <div className="space-y-4">
                 {activities.map((item) => (
-                  <ActivityCard key={item.data.id} activity={item.data as any} />
+                  <ActivityCard key={item.data.id} activity={item.data as ActivityType} />
                 ))}
               </div>
             ) : (
